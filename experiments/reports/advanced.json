@@ -1,0 +1,625 @@
+{
+  "protocol": "new random split; all models refit from scratch; graph and priors use training labels only; selection uses validation only",
+  "limitation": "same labeled dataset was used in prior experiments and full refits; this audit is not a new external test set",
+  "args": {
+    "data_dir": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\data",
+    "features_dir": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\features",
+    "reference_dir": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_optimized",
+    "output_dir": "result_advanced",
+    "predict_from": null,
+    "device": "cuda",
+    "seed": 20261209,
+    "epochs": 80,
+    "patience": 15,
+    "batch_size": 256,
+    "threads": 4,
+    "val_ratio": 0.1,
+    "audit_ratio": 0.1
+  },
+  "environment": {
+    "torch": "2.5.1+cu121",
+    "device": "cuda",
+    "cuda_runtime": "12.1",
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+  },
+  "reference_report_sha256": "491ae9b5f7d10c3208cea858c8b8681b63737e362984cecd82ea3451cbf232d1",
+  "data_sha256": {
+    "items.csv": "33dfa5ac8db3ee3de672a4a602d00d7d24e0c378265004dd30fbd60513ff77db",
+    "symptoms.csv": "35bfa881cce8409b5922afc1804015269928c3cf84673b6620b1b4f0fe6f1141",
+    "test.csv": "5af1c1621e7c8547a0e2a513fc3d57a21ffdf9f6dc9423158540028e087439dc",
+    "train_interactions.csv": "bd5f46e52877b32c3ea540bb666f3c51bec4490f9c3b5314a610a7418838d40c",
+    "user_features.csv": "71d69954b96f8b3463e7fbc58b12d3b8ed460301be7d27677c846f22c5a52b7c",
+    "herb_bge.npz": "d2f535db59b855908cb545b2a3c260715b61101bcb7ed085bae06a849bbb5343",
+    "symptom_bge.npz": "48a060c89bb0724b373f28eb75e80c5392d20f474c3d11aa6ab01f8c42501053"
+  },
+  "sizes": {
+    "train": 21880,
+    "validation": 2431,
+    "audit": 2701,
+    "test": 6753
+  },
+  "control": {
+    "config": {
+      "name": "control_mlp",
+      "kind": "mlp",
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "hidden_dim": 256,
+      "dropout": 0.15,
+      "f1_weighted": true
+    },
+    "epochs": 65,
+    "neural_weight": 0.30000000000000004,
+    "statistical_params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "statistical_weighted": false
+  },
+  "candidates": [
+    {
+      "config": {
+        "name": "attention",
+        "kind": "attention",
+        "lr": 0.001,
+        "hidden_dim": 256,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "f1_weighted": true,
+        "attention_dim": 64,
+        "heads": 4,
+        "attention_layers": 1,
+        "graph_dim": 64,
+        "min_support": 5,
+        "top_k": 16
+      },
+      "best_epoch": 33,
+      "val_f1_at_5": 0.24650725722312927
+    },
+    {
+      "config": {
+        "name": "graph",
+        "kind": "graph",
+        "lr": 0.002,
+        "hidden_dim": 256,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "f1_weighted": true,
+        "attention_dim": 64,
+        "heads": 4,
+        "attention_layers": 1,
+        "graph_dim": 64,
+        "min_support": 5,
+        "top_k": 16
+      },
+      "best_epoch": 34,
+      "val_f1_at_5": 0.24772915244102478,
+      "graph": {
+        "fit_records": 21880,
+        "directed_edges_without_self": 8378,
+        "isolated_nodes": 353
+      }
+    },
+    {
+      "config": {
+        "name": "attention_graph",
+        "kind": "attention_graph",
+        "lr": 0.001,
+        "hidden_dim": 256,
+        "dropout": 0.15,
+        "weight_decay": 0.0001,
+        "f1_weighted": true,
+        "attention_dim": 64,
+        "heads": 4,
+        "attention_layers": 1,
+        "graph_dim": 64,
+        "min_support": 5,
+        "top_k": 16
+      },
+      "best_epoch": 45,
+      "val_f1_at_5": 0.24601857364177704,
+      "graph": {
+        "fit_records": 21880,
+        "directed_edges_without_self": 8378,
+        "isolated_nodes": 353
+      }
+    }
+  ],
+  "fusion_search": [
+    {
+      "model": "attention",
+      "advanced_weight": 0.0,
+      "val_f1_at_5": 0.2544061541557312
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.1,
+      "val_f1_at_5": 0.25481969118118286
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.2,
+      "val_f1_at_5": 0.25603362917900085
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.30000000000000004,
+      "val_f1_at_5": 0.2560884952545166
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.4,
+      "val_f1_at_5": 0.25590381026268005
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.5,
+      "val_f1_at_5": 0.2563113570213318
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.6000000000000001,
+      "val_f1_at_5": 0.25601810216903687
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.7000000000000001,
+      "val_f1_at_5": 0.2547234296798706
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.8,
+      "val_f1_at_5": 0.2529507279396057
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 0.9,
+      "val_f1_at_5": 0.25102341175079346
+    },
+    {
+      "model": "attention",
+      "advanced_weight": 1.0,
+      "val_f1_at_5": 0.24650725722312927
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.0,
+      "val_f1_at_5": 0.2544061541557312
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.1,
+      "val_f1_at_5": 0.25438186526298523
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.2,
+      "val_f1_at_5": 0.25513604283332825
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.30000000000000004,
+      "val_f1_at_5": 0.25501230359077454
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.4,
+      "val_f1_at_5": 0.2552810609340668
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.5,
+      "val_f1_at_5": 0.25478801131248474
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.6000000000000001,
+      "val_f1_at_5": 0.254372775554657
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.7000000000000001,
+      "val_f1_at_5": 0.25393539667129517
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.8,
+      "val_f1_at_5": 0.25230473279953003
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 0.9,
+      "val_f1_at_5": 0.25049832463264465
+    },
+    {
+      "model": "graph",
+      "advanced_weight": 1.0,
+      "val_f1_at_5": 0.24772915244102478
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.0,
+      "val_f1_at_5": 0.2544061541557312
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.1,
+      "val_f1_at_5": 0.25494933128356934
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.2,
+      "val_f1_at_5": 0.25542140007019043
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.30000000000000004,
+      "val_f1_at_5": 0.25595444440841675
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.4,
+      "val_f1_at_5": 0.25543591380119324
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.5,
+      "val_f1_at_5": 0.2555370628833771
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.6000000000000001,
+      "val_f1_at_5": 0.2559109628200531
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.7000000000000001,
+      "val_f1_at_5": 0.2544272243976593
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.8,
+      "val_f1_at_5": 0.25243595242500305
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 0.9,
+      "val_f1_at_5": 0.24972575902938843
+    },
+    {
+      "model": "attention_graph",
+      "advanced_weight": 1.0,
+      "val_f1_at_5": 0.24601857364177704
+    }
+  ],
+  "selected": {
+    "model": "attention",
+    "advanced_weight": 0.5,
+    "val_f1_at_5": 0.2563113570213318
+  },
+  "validation": {
+    "reference": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.2544061541557312
+      },
+      "single_symptom": {
+        "count": 1710,
+        "f1_at_5": 0.23015493154525757
+      },
+      "multiple_symptoms": {
+        "count": 721,
+        "f1_at_5": 0.31192296743392944
+      },
+      "seen_combination": {
+        "count": 2159,
+        "f1_at_5": 0.2560546398162842
+      },
+      "unseen_combination": {
+        "count": 272,
+        "f1_at_5": 0.24132144451141357
+      }
+    },
+    "control_mlp": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.24674738943576813
+      },
+      "single_symptom": {
+        "count": 1710,
+        "f1_at_5": 0.22945374250411987
+      },
+      "multiple_symptoms": {
+        "count": 721,
+        "f1_at_5": 0.2877627909183502
+      },
+      "seen_combination": {
+        "count": 2159,
+        "f1_at_5": 0.2501995265483856
+      },
+      "unseen_combination": {
+        "count": 272,
+        "f1_at_5": 0.21934592723846436
+      }
+    },
+    "statistical": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.24907109141349792
+      },
+      "single_symptom": {
+        "count": 1710,
+        "f1_at_5": 0.2275140881538391
+      },
+      "multiple_symptoms": {
+        "count": 721,
+        "f1_at_5": 0.30019786953926086
+      },
+      "seen_combination": {
+        "count": 2159,
+        "f1_at_5": 0.25072598457336426
+      },
+      "unseen_combination": {
+        "count": 272,
+        "f1_at_5": 0.2359353005886078
+      }
+    },
+    "attention": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.24650725722312927
+      },
+      "single_symptom": {
+        "count": 1710,
+        "f1_at_5": 0.2311091125011444
+      },
+      "multiple_symptoms": {
+        "count": 721,
+        "f1_at_5": 0.2830270826816559
+      },
+      "seen_combination": {
+        "count": 2159,
+        "f1_at_5": 0.2483680248260498
+      },
+      "unseen_combination": {
+        "count": 272,
+        "f1_at_5": 0.23173761367797852
+      }
+    },
+    "graph": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.24772915244102478
+      },
+      "single_symptom": {
+        "count": 1710,
+        "f1_at_5": 0.23097120225429535
+      },
+      "multiple_symptoms": {
+        "count": 721,
+        "f1_at_5": 0.28747400641441345
+      },
+      "seen_combination": {
+        "count": 2159,
+        "f1_at_5": 0.24877822399139404
+      },
+      "unseen_combination": {
+        "count": 272,
+        "f1_at_5": 0.23940201103687286
+      }
+    },
+    "attention_graph": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.24601857364177704
+      },
+      "single_symptom": {
+        "count": 1710,
+        "f1_at_5": 0.23075386881828308
+      },
+      "multiple_symptoms": {
+        "count": 721,
+        "f1_at_5": 0.2822219431400299
+      },
+      "seen_combination": {
+        "count": 2159,
+        "f1_at_5": 0.24853388965129852
+      },
+      "unseen_combination": {
+        "count": 272,
+        "f1_at_5": 0.22605329751968384
+      }
+    },
+    "selected": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.2563113570213318
+      },
+      "single_symptom": {
+        "count": 1710,
+        "f1_at_5": 0.22896139323711395
+      },
+      "multiple_symptoms": {
+        "count": 721,
+        "f1_at_5": 0.3211773633956909
+      },
+      "seen_combination": {
+        "count": 2159,
+        "f1_at_5": 0.2573634088039398
+      },
+      "unseen_combination": {
+        "count": 272,
+        "f1_at_5": 0.24796062707901
+      }
+    }
+  },
+  "audit": {
+    "reference": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.2505907714366913
+      },
+      "single_symptom": {
+        "count": 1907,
+        "f1_at_5": 0.22520342469215393
+      },
+      "multiple_symptoms": {
+        "count": 794,
+        "f1_at_5": 0.31156525015830994
+      },
+      "seen_combination": {
+        "count": 2426,
+        "f1_at_5": 0.251505970954895
+      },
+      "unseen_combination": {
+        "count": 275,
+        "f1_at_5": 0.24251720309257507
+      }
+    },
+    "control_mlp": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.24064964056015015
+      },
+      "single_symptom": {
+        "count": 1907,
+        "f1_at_5": 0.22550176084041595
+      },
+      "multiple_symptoms": {
+        "count": 794,
+        "f1_at_5": 0.2770312428474426
+      },
+      "seen_combination": {
+        "count": 2426,
+        "f1_at_5": 0.24306005239486694
+      },
+      "unseen_combination": {
+        "count": 275,
+        "f1_at_5": 0.2193853259086609
+      }
+    },
+    "statistical": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.24456262588500977
+      },
+      "single_symptom": {
+        "count": 1907,
+        "f1_at_5": 0.22413533926010132
+      },
+      "multiple_symptoms": {
+        "count": 794,
+        "f1_at_5": 0.29362425208091736
+      },
+      "seen_combination": {
+        "count": 2426,
+        "f1_at_5": 0.24739813804626465
+      },
+      "unseen_combination": {
+        "count": 275,
+        "f1_at_5": 0.21954858303070068
+      }
+    },
+    "attention": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.23914459347724915
+      },
+      "single_symptom": {
+        "count": 1907,
+        "f1_at_5": 0.22693891823291779
+      },
+      "multiple_symptoms": {
+        "count": 794,
+        "f1_at_5": 0.2684597969055176
+      },
+      "seen_combination": {
+        "count": 2426,
+        "f1_at_5": 0.2400437444448471
+      },
+      "unseen_combination": {
+        "count": 275,
+        "f1_at_5": 0.23121263086795807
+      }
+    },
+    "graph": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.24025322496891022
+      },
+      "single_symptom": {
+        "count": 1907,
+        "f1_at_5": 0.22771939635276794
+      },
+      "multiple_symptoms": {
+        "count": 794,
+        "f1_at_5": 0.2703564763069153
+      },
+      "seen_combination": {
+        "count": 2426,
+        "f1_at_5": 0.2414568066596985
+      },
+      "unseen_combination": {
+        "count": 275,
+        "f1_at_5": 0.22963525354862213
+      }
+    },
+    "attention_graph": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.23905007541179657
+      },
+      "single_symptom": {
+        "count": 1907,
+        "f1_at_5": 0.22667260468006134
+      },
+      "multiple_symptoms": {
+        "count": 794,
+        "f1_at_5": 0.26877784729003906
+      },
+      "seen_combination": {
+        "count": 2426,
+        "f1_at_5": 0.2409840077161789
+      },
+      "unseen_combination": {
+        "count": 275,
+        "f1_at_5": 0.2219894379377365
+      }
+    },
+    "selected": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.2528860867023468
+      },
+      "single_symptom": {
+        "count": 1907,
+        "f1_at_5": 0.22795069217681885
+      },
+      "multiple_symptoms": {
+        "count": 794,
+        "f1_at_5": 0.31277501583099365
+      },
+      "seen_combination": {
+        "count": 2426,
+        "f1_at_5": 0.2545119822025299
+      },
+      "unseen_combination": {
+        "count": 275,
+        "f1_at_5": 0.23854270577430725
+      }
+    }
+  },
+  "elapsed_seconds": 225.23,
+  "audit_paired_comparison": {
+    "mean_delta": 0.0022952992528379075,
+    "ci95": [
+      -0.00014574846183148103,
+      0.004735829733568665
+    ],
+    "samples": 2000,
+    "seed": 2026,
+    "unit": "prescription_record",
+    "selection_uses_this_result": false
+  }
+}

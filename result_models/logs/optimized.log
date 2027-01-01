@@ -1,0 +1,36 @@
+{"device": "cuda", "torch": "2.5.1+cu121", "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU", "train": 21880, "validation": 2431, "audit": 2701}
+{"best_statistical": {"weighted": false, "params": {"symptom_smoothing": 1.0, "use_exact": true, "exact_smoothing": 0.0}, "val_f1_at_5": 0.24496150016784668}}
+{"model": "dual_tower", "epoch": 1, "loss": 0.15455256432458295, "val_f1_at_5": 0.1210441142320633}
+{"model": "dual_tower", "epoch": 10, "loss": 0.033717435456717036, "val_f1_at_5": 0.18237264454364777}
+{"model": "dual_tower", "epoch": 20, "loss": 0.03268156173678159, "val_f1_at_5": 0.19146867096424103}
+{"model": "dual_tower", "epoch": 30, "loss": 0.03191611169679073, "val_f1_at_5": 0.20296822488307953}
+{"model": "dual_tower", "epoch": 40, "loss": 0.03131146474555816, "val_f1_at_5": 0.2110474705696106}
+{"model": "dual_tower", "epoch": 50, "loss": 0.03088632754477548, "val_f1_at_5": 0.21979829668998718}
+{"finished": "dual_tower", "best_epoch": 50, "val_f1_at_5": 0.21979829668998718}
+{"model": "linear_bce", "epoch": 1, "loss": 0.032816198931315696, "val_f1_at_5": 0.20471832156181335}
+{"model": "linear_bce", "epoch": 10, "loss": 0.028431076802980747, "val_f1_at_5": 0.22950127720832825}
+{"finished": "linear_bce", "best_epoch": 6, "val_f1_at_5": 0.23030169308185577}
+{"model": "linear_f1", "epoch": 1, "loss": 0.027997049335151965, "val_f1_at_5": 0.20441275835037231}
+{"model": "linear_f1", "epoch": 10, "loss": 0.024292653308708008, "val_f1_at_5": 0.23036114871501923}
+{"model": "linear_f1", "epoch": 20, "loss": 0.02386997090397195, "val_f1_at_5": 0.22977463901042938}
+{"finished": "linear_f1", "best_epoch": 11, "val_f1_at_5": 0.2307673543691635}
+{"model": "mlp_f1", "epoch": 1, "loss": 0.027850048895073982, "val_f1_at_5": 0.21910440921783447}
+{"model": "mlp_f1", "epoch": 10, "loss": 0.024335966511226007, "val_f1_at_5": 0.2352711707353592}
+{"model": "mlp_f1", "epoch": 20, "loss": 0.023631526521616486, "val_f1_at_5": 0.2349618524312973}
+{"model": "mlp_f1", "epoch": 30, "loss": 0.023258334757858917, "val_f1_at_5": 0.2370719462633133}
+{"model": "mlp_f1", "epoch": 40, "loss": 0.023006250914969436, "val_f1_at_5": 0.23659111559391022}
+{"model": "mlp_f1", "epoch": 50, "loss": 0.022809278638097008, "val_f1_at_5": 0.2356344610452652}
+{"model": "mlp_f1", "epoch": 60, "loss": 0.02266223496013411, "val_f1_at_5": 0.2383597046136856}
+{"model": "mlp_f1", "epoch": 70, "loss": 0.022531081902261624, "val_f1_at_5": 0.2381000965833664}
+{"finished": "mlp_f1", "best_epoch": 65, "val_f1_at_5": 0.24009330570697784}
+{"validation": {"dual_tower": {"count": 2431, "f1_at_5": 0.21979829668998718}, "statistical": {"count": 2431, "f1_at_5": 0.24496150016784668}, "direct_multilabel": {"count": 2431, "f1_at_5": 0.24009330570697784}, "fusion": {"count": 2431, "f1_at_5": 0.2490004450082779}}, "audit": {"dual_tower": {"count": 2701, "f1_at_5": 0.2149336040019989}, "statistical": {"count": 2701, "f1_at_5": 0.24280774593353271}, "direct_multilabel": {"count": 2701, "f1_at_5": 0.2407425194978714}, "fusion": {"count": 2701, "f1_at_5": 0.24890846014022827}}, "selected_fusion": {"neural_weight": 0.30000000000000004, "val_f1_at_5": 0.2490004450082779}}
+{"model": "mlp_f1", "epoch": 1, "loss": 0.027694116923149898}
+{"model": "mlp_f1", "epoch": 10, "loss": 0.024436515718852962}
+{"model": "mlp_f1", "epoch": 20, "loss": 0.023808654848423847}
+{"model": "mlp_f1", "epoch": 30, "loss": 0.02345901550265854}
+{"model": "mlp_f1", "epoch": 40, "loss": 0.02322158350267358}
+{"model": "mlp_f1", "epoch": 50, "loss": 0.023063193069428632}
+{"model": "mlp_f1", "epoch": 60, "loss": 0.022919431008816684}
+{"model": "mlp_f1", "epoch": 65, "loss": 0.022867343698662862}
+{"finished": "mlp_f1", "best_epoch": 65, "val_f1_at_5": null}
+ʵ�����: F:\Herb_Recommendation_2026\Herb_Recommendation_2026\result_models\optimized\report.json���ύ�ļ�: F:\Herb_Recommendation_2026\Herb_Recommendation_2026\result_models\optimized\submission.csv

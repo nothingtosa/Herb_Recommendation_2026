@@ -1,0 +1,344 @@
+{
+  "protocol": "train/validation/audit are disjoint; all selection uses validation only; final refit uses all labeled records",
+  "args": {
+    "data_dir": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\data",
+    "features_dir": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\features",
+    "output_dir": "result_optimized",
+    "predict_from": null,
+    "device": "cuda",
+    "seed": 2026,
+    "val_ratio": 0.1,
+    "audit_ratio": 0.1,
+    "epochs": 80,
+    "baseline_epochs": 50,
+    "patience": 12,
+    "batch_size": 256,
+    "threads": 4
+  },
+  "environment": {
+    "torch": "2.5.1+cu121",
+    "numpy": "1.26.4",
+    "device": "cuda",
+    "cuda_runtime": "12.1",
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU"
+  },
+  "data_sha256": {
+    "items.csv": "33dfa5ac8db3ee3de672a4a602d00d7d24e0c378265004dd30fbd60513ff77db",
+    "symptoms.csv": "35bfa881cce8409b5922afc1804015269928c3cf84673b6620b1b4f0fe6f1141",
+    "test.csv": "5af1c1621e7c8547a0e2a513fc3d57a21ffdf9f6dc9423158540028e087439dc",
+    "train_interactions.csv": "bd5f46e52877b32c3ea540bb666f3c51bec4490f9c3b5314a610a7418838d40c",
+    "user_features.csv": "71d69954b96f8b3463e7fbc58b12d3b8ed460301be7d27677c846f22c5a52b7c",
+    "herb_bge.npz": "d2f535db59b855908cb545b2a3c260715b61101bcb7ed085bae06a849bbb5343",
+    "symptom_bge.npz": "48a060c89bb0724b373f28eb75e80c5392d20f474c3d11aa6ab01f8c42501053"
+  },
+  "sizes": {
+    "train": 21880,
+    "validation": 2431,
+    "audit": 2701,
+    "test": 6753
+  },
+  "best_statistical": {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.24496150016784668
+  },
+  "neural_candidates": [
+    {
+      "config": {
+        "name": "dual_tower",
+        "kind": "dual_tower",
+        "lr": 0.001,
+        "dim": 32
+      },
+      "best_epoch": 50,
+      "val_f1_at_5": 0.21979829668998718
+    },
+    {
+      "config": {
+        "name": "linear_bce",
+        "kind": "linear",
+        "lr": 0.01,
+        "weight_decay": 0.0001
+      },
+      "best_epoch": 6,
+      "val_f1_at_5": 0.23030169308185577
+    },
+    {
+      "config": {
+        "name": "linear_f1",
+        "kind": "linear",
+        "lr": 0.01,
+        "weight_decay": 0.0001,
+        "f1_weighted": true
+      },
+      "best_epoch": 11,
+      "val_f1_at_5": 0.2307673543691635
+    },
+    {
+      "config": {
+        "name": "mlp_f1",
+        "kind": "mlp",
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "hidden_dim": 256,
+        "dropout": 0.15,
+        "f1_weighted": true
+      },
+      "best_epoch": 65,
+      "val_f1_at_5": 0.24009330570697784
+    }
+  ],
+  "best_neural": {
+    "config": {
+      "name": "mlp_f1",
+      "kind": "mlp",
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "hidden_dim": 256,
+      "dropout": 0.15,
+      "f1_weighted": true
+    },
+    "best_epoch": 65,
+    "val_f1_at_5": 0.24009330570697784
+  },
+  "fusion_candidates": [
+    {
+      "neural_weight": 0.0,
+      "val_f1_at_5": 0.24496150016784668
+    },
+    {
+      "neural_weight": 0.1,
+      "val_f1_at_5": 0.248024120926857
+    },
+    {
+      "neural_weight": 0.2,
+      "val_f1_at_5": 0.24869288504123688
+    },
+    {
+      "neural_weight": 0.30000000000000004,
+      "val_f1_at_5": 0.2490004450082779
+    },
+    {
+      "neural_weight": 0.4,
+      "val_f1_at_5": 0.24899627268314362
+    },
+    {
+      "neural_weight": 0.5,
+      "val_f1_at_5": 0.24802103638648987
+    },
+    {
+      "neural_weight": 0.6000000000000001,
+      "val_f1_at_5": 0.2489442527294159
+    },
+    {
+      "neural_weight": 0.7000000000000001,
+      "val_f1_at_5": 0.2470148801803589
+    },
+    {
+      "neural_weight": 0.8,
+      "val_f1_at_5": 0.24576273560523987
+    },
+    {
+      "neural_weight": 0.9,
+      "val_f1_at_5": 0.24419711530208588
+    },
+    {
+      "neural_weight": 1.0,
+      "val_f1_at_5": 0.24009330570697784
+    }
+  ],
+  "selected_fusion": {
+    "neural_weight": 0.30000000000000004,
+    "val_f1_at_5": 0.2490004450082779
+  },
+  "validation": {
+    "dual_tower": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.21979829668998718
+      },
+      "single_symptom": {
+        "count": 1738,
+        "f1_at_5": 0.2143126279115677
+      },
+      "multiple_symptoms": {
+        "count": 693,
+        "f1_at_5": 0.23355600237846375
+      },
+      "seen_combination": {
+        "count": 2163,
+        "f1_at_5": 0.2200508415699005
+      },
+      "unseen_combination": {
+        "count": 268,
+        "f1_at_5": 0.217759907245636
+      }
+    },
+    "statistical": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.24496150016784668
+      },
+      "single_symptom": {
+        "count": 1738,
+        "f1_at_5": 0.22717352211475372
+      },
+      "multiple_symptoms": {
+        "count": 693,
+        "f1_at_5": 0.2895725667476654
+      },
+      "seen_combination": {
+        "count": 2163,
+        "f1_at_5": 0.24773557484149933
+      },
+      "unseen_combination": {
+        "count": 268,
+        "f1_at_5": 0.22257208824157715
+      }
+    },
+    "direct_multilabel": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.24009330570697784
+      },
+      "single_symptom": {
+        "count": 1738,
+        "f1_at_5": 0.22792141139507294
+      },
+      "multiple_symptoms": {
+        "count": 693,
+        "f1_at_5": 0.27061957120895386
+      },
+      "seen_combination": {
+        "count": 2163,
+        "f1_at_5": 0.24341268837451935
+      },
+      "unseen_combination": {
+        "count": 268,
+        "f1_at_5": 0.21330277621746063
+      }
+    },
+    "fusion": {
+      "overall": {
+        "count": 2431,
+        "f1_at_5": 0.2490004450082779
+      },
+      "single_symptom": {
+        "count": 1738,
+        "f1_at_5": 0.22860650718212128
+      },
+      "multiple_symptoms": {
+        "count": 693,
+        "f1_at_5": 0.300147145986557
+      },
+      "seen_combination": {
+        "count": 2163,
+        "f1_at_5": 0.25143909454345703
+      },
+      "unseen_combination": {
+        "count": 268,
+        "f1_at_5": 0.22931814193725586
+      }
+    }
+  },
+  "audit": {
+    "dual_tower": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.2149336040019989
+      },
+      "single_symptom": {
+        "count": 1912,
+        "f1_at_5": 0.21204304695129395
+      },
+      "multiple_symptoms": {
+        "count": 789,
+        "f1_at_5": 0.22193826735019684
+      },
+      "seen_combination": {
+        "count": 2407,
+        "f1_at_5": 0.2165498435497284
+      },
+      "unseen_combination": {
+        "count": 294,
+        "f1_at_5": 0.20170117914676666
+      }
+    },
+    "statistical": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.24280774593353271
+      },
+      "single_symptom": {
+        "count": 1912,
+        "f1_at_5": 0.2245805561542511
+      },
+      "multiple_symptoms": {
+        "count": 789,
+        "f1_at_5": 0.2869781255722046
+      },
+      "seen_combination": {
+        "count": 2407,
+        "f1_at_5": 0.24649468064308167
+      },
+      "unseen_combination": {
+        "count": 294,
+        "f1_at_5": 0.21262258291244507
+      }
+    },
+    "direct_multilabel": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.2407425194978714
+      },
+      "single_symptom": {
+        "count": 1912,
+        "f1_at_5": 0.2261272519826889
+      },
+      "multiple_symptoms": {
+        "count": 789,
+        "f1_at_5": 0.27616003155708313
+      },
+      "seen_combination": {
+        "count": 2407,
+        "f1_at_5": 0.24404604732990265
+      },
+      "unseen_combination": {
+        "count": 294,
+        "f1_at_5": 0.21369627118110657
+      }
+    },
+    "fusion": {
+      "overall": {
+        "count": 2701,
+        "f1_at_5": 0.24890846014022827
+      },
+      "single_symptom": {
+        "count": 1912,
+        "f1_at_5": 0.2269745171070099
+      },
+      "multiple_symptoms": {
+        "count": 789,
+        "f1_at_5": 0.30206137895584106
+      },
+      "seen_combination": {
+        "count": 2407,
+        "f1_at_5": 0.25143805146217346
+      },
+      "unseen_combination": {
+        "count": 294,
+        "f1_at_5": 0.22819840908050537
+      }
+    }
+  },
+  "test_coverage": {
+    "seen_combination": 0.8104546127646972
+  },
+  "elapsed_seconds": 97.2,
+  "final_neural_epochs": 65,
+  "final_test_seen_combination_rate": 0.821116540796683
+}

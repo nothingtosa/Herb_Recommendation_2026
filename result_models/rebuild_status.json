@@ -1,0 +1,26 @@
+{
+  "started": "2027-01-01T15:53:54.8679381+08:00",
+  "status": "verified",
+  "output": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_models",
+  "final_submission_sha256": "669EAE355137AEB7B44A18BB6583514364E5CF3AD8993B73A4B0B34AC8FFDECF",
+  "stages": [
+    {
+      "name": "baseline",
+      "completed": "2027-01-01T15:54:26.1269384+08:00"
+    },
+    {
+      "name": "optimized",
+      "completed": "2027-01-01T15:55:57.0263143+08:00"
+    },
+    {
+      "name": "advanced",
+      "completed": "2027-01-01T15:59:41.6524166+08:00"
+    },
+    {
+      "name": "oof",
+      "completed": "2027-01-01T16:03:07.2286936+08:00"
+    }
+  ],
+  "current_stage": "oof",
+  "completed": "2027-01-01T16:03:07.2768479+08:00"
+}

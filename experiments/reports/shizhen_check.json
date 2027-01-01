@@ -1,0 +1,85 @@
+{
+  "folds": [
+    {
+      "start": 0,
+      "end": 4501,
+      "n": 3526,
+      "reference": 0.22694693505764008,
+      "delta": {
+        "transfer": 0.001157941180281341,
+        "contrast": 0.0030644529033452272,
+        "calibrated": 0.0029296523425728083
+      }
+    },
+    {
+      "start": 4502,
+      "end": 9003,
+      "n": 3568,
+      "reference": 0.23317895829677582,
+      "delta": {
+        "transfer": 0.000638276687823236,
+        "contrast": 4.478794653550722e-05,
+        "calibrated": 0.0013949800049886107
+      }
+    },
+    {
+      "start": 9004,
+      "end": 13505,
+      "n": 3617,
+      "reference": 0.23443448543548584,
+      "delta": {
+        "transfer": 0.0012431960785761476,
+        "contrast": 0.0007243827567435801,
+        "calibrated": 0.0019698392134159803
+      }
+    },
+    {
+      "start": 13506,
+      "end": 18007,
+      "n": 3669,
+      "reference": 0.2164459079504013,
+      "delta": {
+        "transfer": 0.000975548115093261,
+        "contrast": 0.0006513455300591886,
+        "calibrated": 0.0017472371691837907
+      }
+    },
+    {
+      "start": 18008,
+      "end": 22509,
+      "n": 3551,
+      "reference": 0.2207076996564865,
+      "delta": {
+        "transfer": -0.0004437306197360158,
+        "contrast": 0.0016006989171728492,
+        "calibrated": 0.001892081811092794
+      }
+    },
+    {
+      "start": 22510,
+      "end": 27011,
+      "n": 3623,
+      "reference": 0.2267945408821106,
+      "delta": {
+        "transfer": 0.004169119987636805,
+        "contrast": 0.004942161031067371,
+        "calibrated": 0.004234171472489834
+      }
+    }
+  ],
+  "stats": {
+    "transfer": {
+      "positive": 5,
+      "mean_delta": 0.0012900585716124624
+    },
+    "contrast": {
+      "positive": 6,
+      "mean_delta": 0.0018379715141539539
+    },
+    "calibrated": {
+      "positive": 6,
+      "mean_delta": 0.0023613270022906363
+    }
+  },
+  "limitation": "Unweighted mean of six historical folds on a statistical proxy. Near-duplicate external formulas may remain."
+}

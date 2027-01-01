@@ -1,0 +1,120 @@
+{
+  "train_to_test": {
+    "auc": 0.6316588752948298,
+    "effective_n": 21792.780653167138,
+    "source_n": 27012,
+    "target_n": 6753,
+    "single": 0.6557085739671257,
+    "unseen": 0.17888345920331705,
+    "train_single": 0.7086850288760551,
+    "unseen_symptom_records": 22,
+    "raw_sum_abs_prevalence_error": 0.5725603699684143,
+    "weighted_sum_abs_prevalence_error": 0.24990571666678113
+  },
+  "evaluation": {
+    "result_oof": {
+      "auc": 0.6163780212483072,
+      "effective_n": 2053.4766682275076,
+      "source_n": 2701,
+      "target_n": 6753,
+      "single": 0.7038134024435394,
+      "unseen": 0.09996297667530545,
+      "raw": 0.25391533970832825,
+      "weighted": 0.25611853345678204
+    },
+    "result_block_control": {
+      "auc": 0.6434146563571538,
+      "effective_n": 4195.415761904868,
+      "source_n": 5402,
+      "target_n": 6753,
+      "single": 0.6910403554239171,
+      "unseen": 0.15475749722325063,
+      "raw": 0.2287822663784027,
+      "weighted": 0.2234405569709037
+    },
+    "result_block_confirm": {
+      "auc": 0.6274869605278313,
+      "effective_n": 4240.410175434454,
+      "source_n": 5400,
+      "target_n": 6753,
+      "single": 0.7014814814814815,
+      "unseen": 0.1361111111111111,
+      "raw": 0.23701933026313782,
+      "weighted": 0.23561967716341964
+    }
+  },
+  "adaptation": {
+    "result_block_control": {
+      "auc": 0.5630908805263651,
+      "effective_n": 19574.249642406747,
+      "source_n": 21610,
+      "target_n": 5402,
+      "mlp": {
+        "control": 0.2243770807981491,
+        "weighted": 0.22357229888439178,
+        "paired": {
+          "mean_delta": -0.0008047953784543027,
+          "ci95": [
+            -0.0027169998902765433,
+            0.0010899157593835666
+          ],
+          "samples": 2000,
+          "seed": 2026,
+          "unit": "prescription_record",
+          "selection_uses_this_result": false
+        }
+      },
+      "pipeline": {
+        "control": 0.2287822663784027,
+        "weighted": 0.2275669425725937,
+        "paired": {
+          "mean_delta": -0.0012153108700453375,
+          "ci95": [
+            -0.0023262850375779134,
+            -9.571298131404106e-05
+          ],
+          "samples": 2000,
+          "seed": 2026,
+          "unit": "prescription_record",
+          "selection_uses_this_result": false
+        }
+      }
+    },
+    "result_block_confirm": {
+      "auc": 0.5392474902489014,
+      "effective_n": 20364.69841807521,
+      "source_n": 21612,
+      "target_n": 5400,
+      "mlp": {
+        "control": 0.23200228810310364,
+        "weighted": 0.23107098042964935,
+        "paired": {
+          "mean_delta": -0.0009313253754818881,
+          "ci95": [
+            -0.0028330875766222124,
+            0.000975944930480586
+          ],
+          "samples": 2000,
+          "seed": 2026,
+          "unit": "prescription_record",
+          "selection_uses_this_result": false
+        }
+      },
+      "pipeline": {
+        "control": 0.23701933026313782,
+        "weighted": 0.2365490049123764,
+        "paired": {
+          "mean_delta": -0.0004703195600046052,
+          "ci95": [
+            -0.001403531332741733,
+            0.00048322570637834275
+          ],
+          "samples": 2000,
+          "seed": 2026,
+          "unit": "prescription_record",
+          "selection_uses_this_result": false
+        }
+      }
+    }
+  }
+}

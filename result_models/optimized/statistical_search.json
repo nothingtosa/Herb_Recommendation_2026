@@ -1,0 +1,218 @@
+[
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": false,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.2273952066898346
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.24496150016784668
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 5.0
+    },
+    "val_f1_at_5": 0.2448364943265915
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 20.0
+    },
+    "val_f1_at_5": 0.2379387468099594
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": false,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.22710756957530975
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.24455085396766663
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": true,
+      "exact_smoothing": 5.0
+    },
+    "val_f1_at_5": 0.24480034410953522
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": true,
+      "exact_smoothing": 20.0
+    },
+    "val_f1_at_5": 0.23736271262168884
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": false,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.22223277390003204
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.24424491822719574
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": true,
+      "exact_smoothing": 5.0
+    },
+    "val_f1_at_5": 0.24460537731647491
+  },
+  {
+    "weighted": false,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": true,
+      "exact_smoothing": 20.0
+    },
+    "val_f1_at_5": 0.2356334626674652
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": false,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.22961701452732086
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.24385586380958557
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 5.0
+    },
+    "val_f1_at_5": 0.24477505683898926
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 1.0,
+      "use_exact": true,
+      "exact_smoothing": 20.0
+    },
+    "val_f1_at_5": 0.23675133287906647
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": false,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.22894451022148132
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.24349838495254517
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": true,
+      "exact_smoothing": 5.0
+    },
+    "val_f1_at_5": 0.24447429180145264
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 10.0,
+      "use_exact": true,
+      "exact_smoothing": 20.0
+    },
+    "val_f1_at_5": 0.23591749370098114
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": false,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.22529634833335876
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": true,
+      "exact_smoothing": 0.0
+    },
+    "val_f1_at_5": 0.2429366111755371
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": true,
+      "exact_smoothing": 5.0
+    },
+    "val_f1_at_5": 0.24398505687713623
+  },
+  {
+    "weighted": true,
+    "params": {
+      "symptom_smoothing": 50.0,
+      "use_exact": true,
+      "exact_smoothing": 20.0
+    },
+    "val_f1_at_5": 0.23505298793315887
+  }
+]

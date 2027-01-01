@@ -1,0 +1,190 @@
+{
+  "source": {
+    "source": "https://huggingface.co/datasets/cduoduo/TCM_19W_DataSet-SFT",
+    "raw": 10000,
+    "eligible": 5761,
+    "unique": 5755,
+    "sha256_canonical_rows": "e375eb4f969d43760090f1ced949ea954a8a69ebf62b1ff68e09abf5b4cd7061",
+    "symptoms": 265,
+    "herbs": 481,
+    "new_herbs": 5,
+    "known_formula_rows": 226,
+    "known_pairs": 47
+  },
+  "reference": "corrected",
+  "multi_only": true,
+  "protocol": "Select by validation excluding all external formula overlaps. Historical splits reused. Multi-only exploration followed subgroup review.",
+  "frozen_from": "result_external_transfer\\report.json",
+  "search": [
+    {
+      "mode": "direct",
+      "weight": 0.1,
+      "all": 0.22501178085803986,
+      "clean": 0.224940687417984
+    },
+    {
+      "mode": "direct",
+      "weight": 0.25,
+      "all": 0.22463898360729218,
+      "clean": 0.224565327167511
+    },
+    {
+      "mode": "direct",
+      "weight": 0.5,
+      "all": 0.2234390676021576,
+      "clean": 0.2233573943376541
+    },
+    {
+      "mode": "direct",
+      "weight": 0.8,
+      "all": 0.21963386237621307,
+      "clean": 0.2195887714624405
+    },
+    {
+      "mode": "association",
+      "weight": 0.1,
+      "all": 0.22461475431919098,
+      "clean": 0.22454096376895905
+    },
+    {
+      "mode": "association",
+      "weight": 0.25,
+      "all": 0.22458085417747498,
+      "clean": 0.22456897795200348
+    },
+    {
+      "mode": "association",
+      "weight": 0.5,
+      "all": 0.22439700365066528,
+      "clean": 0.2243838906288147
+    },
+    {
+      "mode": "association",
+      "weight": 0.8,
+      "all": 0.22281619906425476,
+      "clean": 0.22279247641563416
+    },
+    {
+      "mode": "rare",
+      "weight": 0.1,
+      "all": 0.22462600469589233,
+      "clean": 0.22455231845378876
+    },
+    {
+      "mode": "rare",
+      "weight": 0.25,
+      "all": 0.224919855594635,
+      "clean": 0.22484810650348663
+    },
+    {
+      "mode": "rare",
+      "weight": 0.5,
+      "all": 0.22500310838222504,
+      "clean": 0.22493195533752441
+    },
+    {
+      "mode": "rare",
+      "weight": 0.8,
+      "all": 0.22503510117530823,
+      "clean": 0.2249641716480255
+    },
+    {
+      "mode": "hybrid",
+      "weight": 0.1,
+      "all": 0.22480542957782745,
+      "clean": 0.2247329205274582
+    },
+    {
+      "mode": "hybrid",
+      "weight": 0.25,
+      "all": 0.22502896189689636,
+      "clean": 0.22495797276496887
+    },
+    {
+      "mode": "hybrid",
+      "weight": 0.5,
+      "all": 0.22412267327308655,
+      "clean": 0.22404558956623077
+    },
+    {
+      "mode": "hybrid",
+      "weight": 0.8,
+      "all": 0.22293831408023834,
+      "clean": 0.2229154109954834
+    }
+  ],
+  "selected": {
+    "mode": "hybrid",
+    "weight": 0.25,
+    "all": 0.22502896189689636,
+    "clean": 0.22495797276496887
+  },
+  "validation": {
+    "n": 2701,
+    "groups": 2105,
+    "reference": 0.22453854978084564,
+    "candidate": 0.22502896189689636,
+    "delta": 0.0004904121160507202,
+    "formula_ci95": [
+      -0.0006492120570466091,
+      0.001658919561849217
+    ],
+    "clean_n": 2683,
+    "clean_ref": 0.2244642823934555,
+    "clean_candidate": 0.22495797276496887,
+    "experts": 0.22527861595153809
+  },
+  "audit": {
+    "n": 2707,
+    "groups": 2159,
+    "reference": 0.23187938332557678,
+    "candidate": 0.23267298936843872,
+    "delta": 0.0007935682660900056,
+    "formula_ci95": [
+      -0.0003412494476825564,
+      0.0019077522290595454
+    ],
+    "clean_n": 2686,
+    "clean_ref": 0.23184742033481598,
+    "clean_candidate": 0.23264719545841217,
+    "experts": 0.23193442821502686
+  },
+  "tail": {
+    "n": 5402,
+    "groups": 4559,
+    "reference": 0.23337380588054657,
+    "candidate": 0.23425433039665222,
+    "delta": 0.0008805095567367971,
+    "formula_ci95": [
+      4.659741915793164e-05,
+      0.0017451164152806756
+    ],
+    "clean_n": 5367,
+    "clean_ref": 0.23335081338882446,
+    "clean_candidate": 0.23423707485198975,
+    "experts": 0.2305111438035965
+  },
+  "blocks": {
+    "n": 5400,
+    "groups": 4600,
+    "reference": 0.23763732612133026,
+    "candidate": 0.23788076639175415,
+    "delta": 0.00024345231940969825,
+    "formula_ci95": [
+      -0.00043373771802898795,
+      0.0009319872343528487
+    ],
+    "clean_n": 5355,
+    "clean_ref": 0.2373283952474594,
+    "clean_candidate": 0.23753651976585388,
+    "experts": 0.2372378259897232
+  },
+  "file": {
+    "rows": 6753,
+    "changed_experts": 1569,
+    "changed_transfer": 629,
+    "new_herb_rows": 0,
+    "covered": 6635,
+    "sha256": "8957996714ffd692f9e154a7f54bc9b3a0f869e42b9879cdf11a79d74145dfdd"
+  }
+}

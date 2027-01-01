@@ -1,0 +1,95 @@
+{
+  "result_block_control": {
+    "count": 5402,
+    "scores": {
+      "old": 0.22878226908247562,
+      "attention": 0.22554932979294623,
+      "blend": 0.22925421470302437,
+      "guarded": 0.2298755444137981
+    },
+    "deltas": {
+      "blend": {
+        "mean_delta": 0.0004719456644664646,
+        "ci95": [
+          -0.001225897375258394,
+          0.0021615208102812884
+        ],
+        "samples": 2000,
+        "seed": 2026,
+        "unit": "prescription_record",
+        "selection_uses_this_result": false
+      },
+      "guarded": {
+        "mean_delta": 0.001093275376803475,
+        "ci95": [
+          -0.0005337785387405507,
+          0.002668483059554023
+        ],
+        "samples": 2000,
+        "seed": 2026,
+        "unit": "prescription_record",
+        "selection_uses_this_result": false
+      }
+    }
+  },
+  "result_block_confirm": {
+    "count": 5400,
+    "scores": {
+      "old": 0.2370193275303328,
+      "attention": 0.23218042711091733,
+      "blend": 0.2362124470766771,
+      "guarded": 0.2365877705194561
+    },
+    "deltas": {
+      "blend": {
+        "mean_delta": -0.0008068804580856253,
+        "ci95": [
+          -0.0023434490268291145,
+          0.0007876580149556193
+        ],
+        "samples": 2000,
+        "seed": 2026,
+        "unit": "prescription_record",
+        "selection_uses_this_result": false
+      },
+      "guarded": {
+        "mean_delta": -0.00043155702037943734,
+        "ci95": [
+          -0.0019329931252739497,
+          0.0011232081822775018
+        ],
+        "samples": 2000,
+        "seed": 2026,
+        "unit": "prescription_record",
+        "selection_uses_this_result": false
+      }
+    }
+  },
+  "selection": {
+    "candidate": "guarded",
+    "min_deltas": {
+      "blend": -0.0008068804536557062,
+      "guarded": -0.0004315570108767153
+    },
+    "positive_both": false,
+    "limitation": "Retrospective local comparison on reused data. No hidden platform labels."
+  },
+  "files": {
+    "blend.csv": {
+      "model": "blend",
+      "rows": 6753,
+      "changed": 2383,
+      "replaced": 2796,
+      "absolute_gain_ceiling": 0.13148300931508394,
+      "sha256": "561d2ad1044ed91ed2bc766024e7db4ae3764f882248095a1c420ddb72802681"
+    },
+    "submission.csv": {
+      "model": "guarded",
+      "rows": 6753,
+      "changed": 2088,
+      "replaced": 2483,
+      "absolute_gain_ceiling": 0.1164021164021164,
+      "sha256": "4c5f9e36a2981b4a2906c278745983f8b2c37e149682cfa88fdb2fc0ba403e7c"
+    }
+  }
+}

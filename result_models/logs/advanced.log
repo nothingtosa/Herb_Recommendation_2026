@@ -1,0 +1,47 @@
+{"device": "cuda", "seed": 20261209, "train": 21880, "validation": 2431, "audit": 2701, "control_fixed_epochs": 65}
+{"model": "control_mlp", "epoch": 1, "loss": 0.027889035519559815}
+{"model": "control_mlp", "epoch": 10, "loss": 0.02438991902297332}
+{"model": "control_mlp", "epoch": 20, "loss": 0.02368631310611146}
+{"model": "control_mlp", "epoch": 30, "loss": 0.023302634063107005}
+{"model": "control_mlp", "epoch": 40, "loss": 0.02303727061046761}
+{"model": "control_mlp", "epoch": 50, "loss": 0.02284232493510412}
+{"model": "control_mlp", "epoch": 60, "loss": 0.02269473311234218}
+{"model": "control_mlp", "epoch": 65, "loss": 0.022651085164908734}
+{"finished": "control_mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"model": "attention", "epoch": 1, "loss": 0.02787889832770367, "val_f1_at_5": 0.22419151663780212}
+{"model": "attention", "epoch": 10, "loss": 0.024681841695112547, "val_f1_at_5": 0.24361541867256165}
+{"model": "attention", "epoch": 20, "loss": 0.02400233183308101, "val_f1_at_5": 0.24546687304973602}
+{"model": "attention", "epoch": 30, "loss": 0.023581585369772624, "val_f1_at_5": 0.2433265596628189}
+{"model": "attention", "epoch": 40, "loss": 0.023258152042925903, "val_f1_at_5": 0.24468117952346802}
+{"finished": "attention", "best_epoch": 33, "val_f1_at_5": 0.24650725722312927}
+{"model": "graph", "epoch": 1, "loss": 0.028143846138739718, "val_f1_at_5": 0.22445420920848846}
+{"model": "graph", "epoch": 10, "loss": 0.024670878799131626, "val_f1_at_5": 0.2440447211265564}
+{"model": "graph", "epoch": 20, "loss": 0.02397059522555559, "val_f1_at_5": 0.24470219016075134}
+{"model": "graph", "epoch": 30, "loss": 0.023576553037877056, "val_f1_at_5": 0.2470523864030838}
+{"model": "graph", "epoch": 40, "loss": 0.023290415873693154, "val_f1_at_5": 0.2467597872018814}
+{"finished": "graph", "best_epoch": 34, "val_f1_at_5": 0.24772915244102478}
+{"model": "attention_graph", "epoch": 1, "loss": 0.027848528595249656, "val_f1_at_5": 0.2243499755859375}
+{"model": "attention_graph", "epoch": 10, "loss": 0.02466803346735032, "val_f1_at_5": 0.24241837859153748}
+{"model": "attention_graph", "epoch": 20, "loss": 0.02398619433861546, "val_f1_at_5": 0.24476772546768188}
+{"model": "attention_graph", "epoch": 30, "loss": 0.02356827925938357, "val_f1_at_5": 0.24309225380420685}
+{"model": "attention_graph", "epoch": 40, "loss": 0.02324774147605547, "val_f1_at_5": 0.24531053006649017}
+{"model": "attention_graph", "epoch": 50, "loss": 0.023012661280100263, "val_f1_at_5": 0.2440650314092636}
+{"model": "attention_graph", "epoch": 60, "loss": 0.022826453841800445, "val_f1_at_5": 0.24449540674686432}
+{"finished": "attention_graph", "best_epoch": 45, "val_f1_at_5": 0.24601857364177704}
+{"selected": {"model": "attention", "advanced_weight": 0.5, "val_f1_at_5": 0.2563113570213318}, "audit": {"reference": 0.2505907714366913, "control_mlp": 0.24064964056015015, "statistical": 0.24456262588500977, "attention": 0.23914459347724915, "graph": 0.24025322496891022, "attention_graph": 0.23905007541179657, "selected": 0.2528860867023468}}
+{"model": "control_mlp", "epoch": 1, "loss": 0.027695931347497177}
+{"model": "control_mlp", "epoch": 10, "loss": 0.024417982831559815}
+{"model": "control_mlp", "epoch": 20, "loss": 0.0237902123434145}
+{"model": "control_mlp", "epoch": 30, "loss": 0.023431421791414463}
+{"model": "control_mlp", "epoch": 40, "loss": 0.023224150359533496}
+{"model": "control_mlp", "epoch": 50, "loss": 0.023030745829544508}
+{"model": "control_mlp", "epoch": 60, "loss": 0.022901517240167566}
+{"model": "control_mlp", "epoch": 65, "loss": 0.022854050724273007}
+{"finished": "control_mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"model": "attention", "epoch": 1, "loss": 0.027712012615342254}
+{"model": "attention", "epoch": 10, "loss": 0.024701360665514403}
+{"model": "attention", "epoch": 20, "loss": 0.024058846567324245}
+{"model": "attention", "epoch": 30, "loss": 0.0236833104376932}
+{"model": "attention", "epoch": 33, "loss": 0.02357891889990444}
+{"finished": "attention", "best_epoch": 33, "val_f1_at_5": null}
+�߼�ʵ�����: F:\Herb_Recommendation_2026\Herb_Recommendation_2026\result_models\advanced\report.json���ύ�ļ�: F:\Herb_Recommendation_2026\Herb_Recommendation_2026\result_models\advanced\submission.csv

@@ -1,0 +1,4 @@
+# NVIDIA GPU: PyTorch 2.5.1 with CUDA 12.1 (Windows/Linux).
+--extra-index-url https://download.pytorch.org/whl/cu121
+-r requirements.txt
+torch==2.5.1+cu121

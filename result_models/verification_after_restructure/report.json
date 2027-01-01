@@ -1,0 +1,136 @@
+{
+  "device": "cuda",
+  "torch": "2.5.1+cu121",
+  "test_records": 6753,
+  "checkpoints": [
+    {
+      "path": "advanced\\final\\attention.pt",
+      "sha256": "167299435125051d856b1ec6fb4d30172ef246482e113c655f32290ac4b5bec2"
+    },
+    {
+      "path": "advanced\\final\\control_mlp.pt",
+      "sha256": "115345836e0d0cce70752e8f006df8db1fcbdaac32c025f5ff583b6ffe0d1dc0"
+    },
+    {
+      "path": "advanced\\validation_models\\attention.pt",
+      "sha256": "8c9a67c19711fa2964e37e9c50f9a7635c5dc1c89657391d531585686f4b6087"
+    },
+    {
+      "path": "advanced\\validation_models\\attention_graph.pt",
+      "sha256": "f6ea77000173ab6be7e035063b86c88e52f2b792164bb8073342a995577a0fa4"
+    },
+    {
+      "path": "advanced\\validation_models\\control_mlp.pt",
+      "sha256": "8ca9ee886d2d4e97b797ff515978ae591bcfb30ce2bd1f47a0e3a105f746e138"
+    },
+    {
+      "path": "advanced\\validation_models\\graph.pt",
+      "sha256": "4c4f372c95315062977bbfa492c1e411a3d2c96e6c6e7e617162bbad8e369393"
+    },
+    {
+      "path": "baseline\\model.pt",
+      "sha256": "542ac23c8c34447f1cfc3916580dc57150044426e550d3909c4cb040d983081f"
+    },
+    {
+      "path": "oof\\final\\base\\mlp.pt",
+      "sha256": "fe1673e345d31a0f0f9a5f997a136d08cd6ff54651df5dfe3a26a0168bdcf35d"
+    },
+    {
+      "path": "oof\\final\\meta.pt",
+      "sha256": "e0af8330b306c1b3cb4ed08f2085e3e8f688f83a135240c905a7cfbd2f608b5e"
+    },
+    {
+      "path": "oof\\oof_full\\fold_0\\mlp.pt",
+      "sha256": "f1314d0354e8d45d0f72eddd67fd298ccdf407adfc0612332defd61cb6327688"
+    },
+    {
+      "path": "oof\\oof_full\\fold_1\\mlp.pt",
+      "sha256": "e11f41d46748118ce8e7f8eafb20c51c34080d464409ace01b15693e5fa8d998"
+    },
+    {
+      "path": "oof\\oof_full\\fold_2\\mlp.pt",
+      "sha256": "4b5b92f925efd4f2a4496b40e61120d64ef408c99b257d88a91eced2efca23a7"
+    },
+    {
+      "path": "oof\\oof_train\\fold_0\\mlp.pt",
+      "sha256": "54c4d95fb22462a0fda6d85fe133fca7f6b6a90240ae8cf3cc987a0da1a7bd63"
+    },
+    {
+      "path": "oof\\oof_train\\fold_1\\mlp.pt",
+      "sha256": "2796bab54c8c1384c8f0be97b758f60e955de863de1ed150ece0332ebf211587"
+    },
+    {
+      "path": "oof\\oof_train\\fold_2\\mlp.pt",
+      "sha256": "cdfe43e96c0c927ff675d1080a922cc859e88e0b6f165420e6a944ddb60d3615"
+    },
+    {
+      "path": "oof\\validation_base\\mlp.pt",
+      "sha256": "ba4ac9212581123e4ac50a27e047256203891256ea6fcee98754bbd296107e34"
+    },
+    {
+      "path": "oof\\validation_meta.pt",
+      "sha256": "6a202e2d25a6bb085848e95371907b29c3e3e2f32dca212a2bf3812a37951989"
+    },
+    {
+      "path": "optimized\\final\\mlp_f1.pt",
+      "sha256": "2bc3ed67ec0383a83f73050b3afc8336cb5b14fed781db7f4691a03c5d186b37"
+    },
+    {
+      "path": "optimized\\validation_models\\dual_tower.pt",
+      "sha256": "024ea12ed67fb514602964db93f8fbaaaf42c642e0640a1f6c56e3cd1904b744"
+    },
+    {
+      "path": "optimized\\validation_models\\linear_bce.pt",
+      "sha256": "a3251968996391da2827273efb34acdc36f2ac4abe5839921357cb98a3d23a7e"
+    },
+    {
+      "path": "optimized\\validation_models\\linear_f1.pt",
+      "sha256": "e3eb95858903009f9b4d8c05c4c88cec842e4b6cb6e612be54049b1a1c54569e"
+    },
+    {
+      "path": "optimized\\validation_models\\mlp_f1.pt",
+      "sha256": "a2282b3ea55ba1b4773c3bf54ef52d21de79ece96709fd2436f0130a52ce92e4"
+    }
+  ],
+  "predictions": {
+    "baseline": {
+      "exact_match": true,
+      "files": [
+        "submission.csv"
+      ]
+    },
+    "optimized": {
+      "exact_match": true,
+      "files": [
+        "submission.csv",
+        "submission_neural.csv",
+        "submission_statistical.csv"
+      ]
+    },
+    "advanced": {
+      "exact_match": true,
+      "files": [
+        "submission.csv",
+        "submission_advanced.csv",
+        "submission_reference.csv"
+      ]
+    },
+    "oof": {
+      "exact_match": true,
+      "files": [
+        "submission.csv",
+        "submission_adaptive.csv",
+        "submission_reference.csv",
+        "submission_retrieval.csv",
+        "submission_retrieval_blend.csv"
+      ]
+    }
+  },
+  "original_final_submission_unchanged": true,
+  "weights_count": 22,
+  "historical_configuration_matches": {
+    "optimized": true,
+    "advanced": true,
+    "oof": true
+  }
+}

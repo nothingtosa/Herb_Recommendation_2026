@@ -1,0 +1,7 @@
+{
+  "retrieval_weight": 0.30000000000000004,
+  "gate_weight": 0.0,
+  "gate_epochs": 30,
+  "rank_epochs": 4,
+  "rank_strength": 0.5
+}

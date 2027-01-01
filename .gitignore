@@ -1,0 +1,59 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.conda/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.temp
+*.log
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+
+# Generated model weights and prediction arrays
+*.pt
+*.pth
+*.ckpt
+*.npz
+# The two supplied name-vector files are project inputs, not training caches.
+!features/herb_bge.npz
+!features/symptom_bge.npz
+
+# Raw external downloads; processed inputs remain versioned.
+/external_tcm19/
+/external_formulas*.jsonl
+/data/external/raw/
+
+# Document build previews, temporary tools, and local cleanup logs
+/defense_build/
+/report_build/
+/清理记录.json
+/result_*_check/
+/result_*_recheck/
+
+# Intermediate experiments are regenerated locally. Only the final result is versioned.
+/result/
+/result_*/
+!/result_chapter/
+/result_chapter/*
+!/result_chapter/submission.csv
+!/result_chapter/report.json
+
+# Include all regenerated model artifacts, overriding extension/log exclusions above.
+!/result_models/
+!/result_models/**

@@ -1,0 +1,81 @@
+{"device": "cuda", "train": 21880, "validation": 2431, "audit": 2701, "folds": 3}
+{"oof_stage": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_models\\oof\\oof_train", "fold": 0, "train": 14586, "predict": 7294}
+{"model": "mlp", "epoch": 1, "loss": 0.028263869835453304}
+{"model": "mlp", "epoch": 10, "loss": 0.02430111021886355}
+{"model": "mlp", "epoch": 20, "loss": 0.023444343754151026}
+{"model": "mlp", "epoch": 30, "loss": 0.023003081668637734}
+{"model": "mlp", "epoch": 40, "loss": 0.022673493498688812}
+{"model": "mlp", "epoch": 50, "loss": 0.022440104953353173}
+{"model": "mlp", "epoch": 60, "loss": 0.022268908579261577}
+{"model": "mlp", "epoch": 65, "loss": 0.022186304403891147}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"oof_stage": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_models\\oof\\oof_train", "fold": 1, "train": 14587, "predict": 7293}
+{"model": "mlp", "epoch": 1, "loss": 0.028391439984821673}
+{"model": "mlp", "epoch": 10, "loss": 0.024426577489534775}
+{"model": "mlp", "epoch": 20, "loss": 0.023559863207607803}
+{"model": "mlp", "epoch": 30, "loss": 0.02311537605254786}
+{"model": "mlp", "epoch": 40, "loss": 0.02278982314022653}
+{"model": "mlp", "epoch": 50, "loss": 0.022561685048652053}
+{"model": "mlp", "epoch": 60, "loss": 0.022370140016581545}
+{"model": "mlp", "epoch": 65, "loss": 0.022291522785431804}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"oof_stage": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_models\\oof\\oof_train", "fold": 2, "train": 14587, "predict": 7293}
+{"model": "mlp", "epoch": 1, "loss": 0.028279614724770988}
+{"model": "mlp", "epoch": 10, "loss": 0.02432094068469035}
+{"model": "mlp", "epoch": 20, "loss": 0.023430978899635593}
+{"model": "mlp", "epoch": 30, "loss": 0.02296278816192286}
+{"model": "mlp", "epoch": 40, "loss": 0.02265711027477377}
+{"model": "mlp", "epoch": 50, "loss": 0.022427760852717745}
+{"model": "mlp", "epoch": 60, "loss": 0.022215888900165816}
+{"model": "mlp", "epoch": 65, "loss": 0.022133746467182892}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"model": "mlp", "epoch": 1, "loss": 0.02789925360810386}
+{"model": "mlp", "epoch": 10, "loss": 0.02439310188921104}
+{"model": "mlp", "epoch": 20, "loss": 0.023696065341314843}
+{"model": "mlp", "epoch": 30, "loss": 0.023308341463915392}
+{"model": "mlp", "epoch": 40, "loss": 0.023046597440674273}
+{"model": "mlp", "epoch": 50, "loss": 0.022851473234689213}
+{"model": "mlp", "epoch": 60, "loss": 0.02271711220471035}
+{"model": "mlp", "epoch": 65, "loss": 0.022644973280660848}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"selection": {"retrieval_weight": 0.30000000000000004, "gate_weight": 0.0, "gate_epochs": 30, "rank_epochs": 4, "rank_strength": 0.5}, "audit": {"reference": 0.25150611996650696, "retrieval": 0.25147172808647156, "retrieval_blend": 0.25366079807281494, "adaptive": 0.25366079807281494, "reranked": 0.25391533970832825}}
+{"oof_stage": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_models\\oof\\oof_full", "fold": 0, "train": 18008, "predict": 9004}
+{"model": "mlp", "epoch": 1, "loss": 0.028008598690295632}
+{"model": "mlp", "epoch": 10, "loss": 0.024274398146179824}
+{"model": "mlp", "epoch": 20, "loss": 0.02351015210416464}
+{"model": "mlp", "epoch": 30, "loss": 0.023084626098253208}
+{"model": "mlp", "epoch": 40, "loss": 0.022820730730460943}
+{"model": "mlp", "epoch": 50, "loss": 0.022596309260228962}
+{"model": "mlp", "epoch": 60, "loss": 0.02243866109148972}
+{"model": "mlp", "epoch": 65, "loss": 0.0223440121990053}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"oof_stage": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_models\\oof\\oof_full", "fold": 1, "train": 18008, "predict": 9004}
+{"model": "mlp", "epoch": 1, "loss": 0.028106136991415273}
+{"model": "mlp", "epoch": 10, "loss": 0.024384095688916904}
+{"model": "mlp", "epoch": 20, "loss": 0.02359166562636658}
+{"model": "mlp", "epoch": 30, "loss": 0.023169649277512947}
+{"model": "mlp", "epoch": 40, "loss": 0.022877498713137042}
+{"model": "mlp", "epoch": 50, "loss": 0.022675345178076237}
+{"model": "mlp", "epoch": 60, "loss": 0.02250997779741122}
+{"model": "mlp", "epoch": 65, "loss": 0.0224257697533735}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"oof_stage": "F:\\Herb_Recommendation_2026\\Herb_Recommendation_2026\\result_models\\oof\\oof_full", "fold": 2, "train": 18008, "predict": 9004}
+{"model": "mlp", "epoch": 1, "loss": 0.028253137562233625}
+{"model": "mlp", "epoch": 10, "loss": 0.024497385927435028}
+{"model": "mlp", "epoch": 20, "loss": 0.023714603608791057}
+{"model": "mlp", "epoch": 30, "loss": 0.023301321577888126}
+{"model": "mlp", "epoch": 40, "loss": 0.023011074125475484}
+{"model": "mlp", "epoch": 50, "loss": 0.02279168412400478}
+{"model": "mlp", "epoch": 60, "loss": 0.022648388097043674}
+{"model": "mlp", "epoch": 65, "loss": 0.022543018735922054}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+{"model": "mlp", "epoch": 1, "loss": 0.027688610382509395}
+{"model": "mlp", "epoch": 10, "loss": 0.02441753317969791}
+{"model": "mlp", "epoch": 20, "loss": 0.023794697564248065}
+{"model": "mlp", "epoch": 30, "loss": 0.023446079538289696}
+{"model": "mlp", "epoch": 40, "loss": 0.02320671787654561}
+{"model": "mlp", "epoch": 50, "loss": 0.02302042417273457}
+{"model": "mlp", "epoch": 60, "loss": 0.022900344530035262}
+{"model": "mlp", "epoch": 65, "loss": 0.022833208569628775}
+{"finished": "mlp", "best_epoch": 65, "val_f1_at_5": null}
+OOF·�����: F:\Herb_Recommendation_2026\Herb_Recommendation_2026\result_models\oof\submission.csv
