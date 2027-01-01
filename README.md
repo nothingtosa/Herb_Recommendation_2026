@@ -1,2 +1,0 @@
-# Herb_Recommendation_2026
-北京交通大学WEB搜索与推荐系统导论课程实验源码
